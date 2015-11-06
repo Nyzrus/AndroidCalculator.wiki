@@ -5,3 +5,4 @@ This was my first Android project built for an Android Development class I took 
 However, the UI turned out quite nice, and it looks neat and well-packaged, so I thought I'd share it on the grounds of an encouraging foray into UI/UX considerations.
 
 <img src="https://github.com/Nyzrus/AndroidCalculator/blob/master/app/src/main/res/drawable/calculator.png" width="150">
+<img src="https://github.com/Nyzrus/AndroidCalculator/blob/master/app/src/main/res/drawable/calculatorNumber.png" width="150">
